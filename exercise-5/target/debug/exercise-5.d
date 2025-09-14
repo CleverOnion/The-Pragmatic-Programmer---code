@@ -1,0 +1,1 @@
+F:\code\new\books\The\ Pragmatic\ Programmer\ -\ code\exercise-5\target\debug\exercise-5.exe: F:\code\new\books\The\ Pragmatic\ Programmer\ -\ code\exercise-5\src\command.rs F:\code\new\books\The\ Pragmatic\ Programmer\ -\ code\exercise-5\src\main.rs F:\code\new\books\The\ Pragmatic\ Programmer\ -\ code\exercise-5\src\paintbrush.rs
